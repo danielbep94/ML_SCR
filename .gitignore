@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+data/bronze/
+data/silver/
+logs/
+.DS_Store
+*.jsonl
+*.json
+!data/.gitkeep

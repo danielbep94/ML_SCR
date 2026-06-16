@@ -1,0 +1,23 @@
+scraper:
+  base_url: "https://autos.mercadolibre.com.mx"
+  headless: true
+  max_pages: 200
+  concurrency: 1          # keep at 1 to avoid detection
+  request_delay_min: 1.5  # seconds
+  request_delay_max: 3.5
+  max_retries: 3
+  viewport:
+    width: 1280
+    height: 800
+
+proxy:
+  enabled: false
+  # host: "proxy.example.com"
+  # port: 8080
+  # username: ""
+  # password: ""
+
+paths:
+  bronze: "data/bronze"
+  silver: "data/silver"
+  logs:   "logs"

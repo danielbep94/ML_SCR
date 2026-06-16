@@ -1,0 +1,37 @@
+# =============================================================================
+# requirements.txt — Mercado Libre Mexico Vehicle Scraper
+# Pin major versions for reproducibility; update with `pip-compile`.
+# =============================================================================
+
+# ── Async browser automation ──────────────────────────────────────────────────
+playwright>=1.44.0,<2.0.0
+playwright-stealth>=1.0.6,<2.0.0
+
+# ── Data validation & modelling ───────────────────────────────────────────────
+pydantic>=2.7.0,<3.0.0
+
+# ── Data processing ───────────────────────────────────────────────────────────
+pandas>=2.2.0,<3.0.0
+numpy>=1.26.0,<2.0.0
+
+# ── Configuration ─────────────────────────────────────────────────────────────
+pyyaml>=6.0.1,<7.0.0
+python-dotenv>=1.0.0,<2.0.0
+
+# ── HTTP utilities (fallback / helper requests) ───────────────────────────────
+httpx>=0.27.0,<1.0.0
+tenacity>=8.3.0,<10.0.0        # retry decorator
+
+# ── Async utilities ───────────────────────────────────────────────────────────
+asyncio-throttle>=1.0.2
+
+# ── Logging & observability ───────────────────────────────────────────────────
+loguru>=0.7.2,<1.0.0
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest>=8.2.0,<9.0.0
+pytest-asyncio>=0.23.0,<1.0.0
+pytest-mock>=3.14.0,<4.0.0
+
+# ── Dev / linting (optional, remove from prod image) ─────────────────────────
+ruff>=0.4.0
