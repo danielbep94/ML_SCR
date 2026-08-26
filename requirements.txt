@@ -35,3 +35,9 @@ pytest-mock>=3.14.0,<4.0.0
 
 # ── Dev / linting (optional, remove from prod image) ─────────────────────────
 ruff>=0.4.0
+
+# Parquet support
+pyarrow>=15.0.0
+
+# Required by playwright-stealth 1.0.6
+setuptools<81
